@@ -9,5 +9,8 @@
   "changelogUrl": "https://github.com/keijiro/unity-depth-anything-v2-coreml/blob/main/CHANGELOG.md",
   "documentationUrl": "https://github.com/keijiro/unity-depth-anything-v2-coreml",
   "licensesUrl": "https://github.com/keijiro/unity-depth-anything-v2-coreml/blob/main/LICENSE",
-  "license": "SEE LICENSE IN LICENSE"
+  "license": "SEE LICENSE IN LICENSE",
+  "_upm": {
+    "changelog": "- Initial release."
+  }
 }
