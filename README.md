@@ -1,5 +1,7 @@
 # Depth Anything V2 Core ML Package for Unity
 
+![gif](https://github.com/user-attachments/assets/a0074cd1-ad3e-462e-a66b-1f2d7036085d)
+
 This Unity package runs Depth Anything V2 (Small) monocular depth estimation on
 macOS and iOS using Core ML and Metal.
 
