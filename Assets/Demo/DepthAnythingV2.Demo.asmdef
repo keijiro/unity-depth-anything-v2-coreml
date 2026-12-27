@@ -1,0 +1,4 @@
+{
+  "name": "DepthAnythingV2.Demo",
+  "references": ["DepthAnythingV2.CoreML.Runtime"]
+}

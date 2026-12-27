@@ -1,0 +1,5 @@
+{
+  "name": "DepthAnythingV2.CoreML.Runtime",
+  "rootNamespace": "DepthAnythingV2.CoreML",
+  "allowUnsafeCode": true
+}

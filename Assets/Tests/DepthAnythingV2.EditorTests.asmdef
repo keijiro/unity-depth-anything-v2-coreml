@@ -1,0 +1,6 @@
+{
+  "name": "DepthAnythingV2.EditorTests",
+  "references": ["DepthAnythingV2.Demo", "DepthAnythingV2.CoreML.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

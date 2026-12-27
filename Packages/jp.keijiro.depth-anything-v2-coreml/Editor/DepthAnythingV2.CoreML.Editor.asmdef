@@ -1,0 +1,7 @@
+{
+  "name": "DepthAnythingV2.CoreML.Editor",
+  "rootNamespace": "DepthAnythingV2.CoreML.Editor",
+  "includePlatforms": [
+    "Editor"
+  ]
+}

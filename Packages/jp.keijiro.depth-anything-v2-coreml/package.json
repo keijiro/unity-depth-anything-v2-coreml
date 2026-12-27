@@ -1,0 +1,13 @@
+{
+  "name": "jp.keijiro.depth-anything-v2-coreml",
+  "version": "1.0.0",
+  "displayName": "Depth Anything V2 Core ML",
+  "description": "Real-time Depth Anything V2 depth estimation for macOS and iOS using Core ML and Metal.",
+  "unity": "6000.0",
+  "author": "Keijiro Takahashi",
+  "dependencies": {},
+  "changelogUrl": "https://github.com/keijiro/unity-depth-anything-v2-coreml/blob/main/CHANGELOG.md",
+  "documentationUrl": "https://github.com/keijiro/unity-depth-anything-v2-coreml",
+  "licensesUrl": "https://github.com/keijiro/unity-depth-anything-v2-coreml/blob/main/LICENSE",
+  "license": "SEE LICENSE IN LICENSE"
+}

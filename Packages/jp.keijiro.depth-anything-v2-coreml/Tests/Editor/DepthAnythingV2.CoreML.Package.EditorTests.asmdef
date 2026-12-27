@@ -1,0 +1,13 @@
+{
+  "name": "DepthAnythingV2.CoreML.Package.EditorTests",
+  "rootNamespace": "DepthAnythingV2.CoreML.Tests.Editor",
+  "references": [
+    "DepthAnythingV2.CoreML.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
